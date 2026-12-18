@@ -1,0 +1,13 @@
+{
+  "name": "smart-campus-helpdesk",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "test:servers": "node scripts/verify-foundation.mjs",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": { "concurrently": "^9.2.1" }
+}
